@@ -1,0 +1,19 @@
+/* Identidade escolhida: Órbita lilás com abertura do Observatório. */
+:root{--paper:#eee7fa;--ink:#292338;--purple:#d9c9f3;--line:#c4b6d4}body{background:var(--paper);color:var(--ink)}header{background:#f7f3fc;border-color:#c4b6d4}header .brand{color:#392b50}header a:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #604180;outline-offset:5px}.button.dark{background:#604180;color:#fff;border-color:#604180}.button.outline{background:#fffdf8;color:#392b50;border-color:#88739c}.hero{background:#24203e;color:#faf6ff;max-width:none}.hero .intro,.hero .hero-foot{color:#d3c8e5}.hero .eyebrow{color:#faf6ff}.hero .dot{background:#d6bdfa}.hero h1 em{background:none;color:#d6bdfa;transform:none;padding:0;margin:0}.hero .star,.hero .art-spark{color:#d6bdfa}.hero .dark{background:#d6bdfa;color:#241834;border-color:#d6bdfa}.hero .text-link{color:#faf6ff}.hero :is(a,button):focus-visible{outline-color:#f5d78c}.hero .orbit{border-color:#aa97c5}.hero .feature-card{background:#d9c9f3;color:#292338;border-color:#aa97c5;box-shadow:18px 20px 0 #8d77ad26,0 0 55px #b9a2ed30}.hero .back-card{display:none}.hero .card-art i{display:none}.hero .card-art>span{color:#292338}.hero .art-caption{color:#d3c8e5}.ticker{background:#ded0f1;border-color:#c4b6d4}.section-head>p,.section-head>div>p:not(.eyebrow),.caption,.intro{color:#594f69}.lab{background:#f7f3fc}.project{background:#e2d6f1}.curriculum article,.notebook{background:#fffdf8;border-color:#c4b6d4}footer{background:#f7f3fc;border-color:#c4b6d4}h1 em{background:#d9c9f3;color:#292338}.print-site,.qualities-page,.deck-page{background:#eee7fa;min-height:100vh}.print-site main,.qualities-page main{background:transparent}.qualities-intro>p:not(.eyebrow),.qualities-source,.print-help,.print-instructions p{color:#594f69}.print-downloads article{background:#fffdf8;border-color:#b5a3c8}.print-card img,.print-preview img{box-shadow:0 8px 24px #392b5017}.print-card>span{color:#51425f}.player-search input{border-color:#88739c}.print-card:focus-visible{outline-color:#604180}.qualities-actions .button{min-height:48px}.brand-light{font-size:27px;font-weight:700}.hero-art{background:radial-gradient(ellipse,#b29ae326,transparent 65%)}.hero .orbit.one{transform:rotate(-28deg) scaleY(.7)}.hero .orbit.two{display:none}.hero .feature-question{font-size:12px}.quality-card{color:#292338}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}@media print{body,.print-site,.qualities-page{background:white!important}}
+/* O nome é uma única unidade: sem gap interno ou tamanhos divergentes no celular. */
+.brand{display:inline-flex;align-items:center;gap:9px;flex-shrink:0;white-space:nowrap;line-height:1.15;min-height:44px}.brand .brand-word{font:inherit;letter-spacing:inherit;white-space:nowrap}.brand .brand-icon{display:block;font-size:1.3em;line-height:1;margin:0;flex-shrink:0}
+
+/* Identidade compartilhada do ATIVar, com subtítulo em todas as páginas. */
+.brand .brand-copy{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.brand .brand-subtitle{display:block;font-family:'DM Sans',sans-serif;font-size:.875rem;font-weight:400;line-height:1.35;letter-spacing:0;white-space:normal;max-width:17rem}
+header{height:auto;min-height:91px;flex-wrap:wrap;padding-top:1rem;padding-bottom:1rem}
+.hero .ativar-title{white-space:nowrap;font-size:clamp(3.5rem,7.8vw,7rem);letter-spacing:-.045em}
+.hero .ativar-subtitle{font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.35;font-weight:500;margin:1rem 0 1.5rem;max-width:24rem}
+.lab-toolbar .brand{font-size:1.5rem;letter-spacing:-.03em}
+.lab-toolbar{height:auto;flex-wrap:wrap;gap:1rem}
+@media(max-width:600px){
+ header .brand{flex-basis:100%;white-space:normal}
+ .brand .brand-subtitle{font-size:.875rem}
+ .hero .ativar-title .star{display:none}
+ .lab-toolbar .brand{order:-1;flex-basis:100%}
+}

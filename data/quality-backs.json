@@ -1,0 +1,38 @@
+{
+  "Pluralidade": {
+    "slug": "pluralidade",
+    "color": "#b4a3e6",
+    "exemplos": 6,
+    "qualidades": 15
+  },
+  "Ativismo": {
+    "slug": "ativismo",
+    "color": "#9ddfea",
+    "exemplos": 5,
+    "qualidades": 13
+  },
+  "Participação": {
+    "slug": "participacao",
+    "color": "#f0ade6",
+    "exemplos": 7,
+    "qualidades": 12
+  },
+  "Ecologia": {
+    "slug": "ecologia",
+    "color": "#a4dfba",
+    "exemplos": 8,
+    "qualidades": 10
+  },
+  "Corporificação": {
+    "slug": "corporificacao",
+    "color": "#d0a0e3",
+    "exemplos": 4,
+    "qualidades": 11
+  },
+  "Autorrevelação": {
+    "slug": "autorrevelacao",
+    "color": "#f9d77d",
+    "exemplos": 9,
+    "qualidades": 14
+  }
+}

@@ -1,0 +1,10 @@
+ATIVar — Naipes autorais
+
+SVGs vetorizados a partir dos seis PNGs fornecidos pela pessoa autora.
+As formas e as cores foram mantidas; texturas e brilhos foram aproximados por áreas vetoriais de cor. Fundo branco removido.
+
+A versão autorrevelacao-impressao.svg reforça o contraste e a espessura dos traços para o tamanho pequeno nas cartas. O arquivo autorrevelacao.svg preserva o amarelo original.
+
+Participação mantém a composição triangular enviada. Pluralidade mantém as estrelas multicoloridas.
+
+Aplicação final: naipes somente no cabeçalho da frente, sem caixa branca. Versos preservados. Participação tem uma versão em rosa escuro para contraste com o cabeçalho rosa.

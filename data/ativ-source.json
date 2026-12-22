@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "quality": "Pluralidade",
+    "perception": "Percepção de sensibilidade étnica",
+    "question": "A interface e a linguagem utilizada respeitam e representam pessoas de diferentes grupos étnicos?",
+    "example": "Uma plataforma educacional apresenta cientistas de diferentes origens étnicas, sem recorrer a estereótipos.",
+    "row": 3
+  },
+  {
+    "id": 2,
+    "quality": "Pluralidade",
+    "perception": "Percepção de sensibilidade à extraversão",
+    "question": "A interface e a linguagem utilizada consideram pessoas com diferentes formas de se expressar e interagir?",
+    "example": "Uma ferramenta colaborativa permite contribuir por mensagens escritas, sem exigir participação em chamadas ao vivo.",
+    "row": 4
+  },
+  {
+    "id": 3,
+    "quality": "Pluralidade",
+    "perception": "Percepção de sensibilidade de gênero",
+    "question": "A interface e a linguagem utilizada respeitam e representam pessoas de diferentes gêneros?",
+    "example": "Um cadastro permite diferentes identidades de gênero em vez de apresentar apenas “masculino” e “feminino”. Usar “pessoa usuária” em vez de uma expressão que pressuponha que todo usuário é homem.",
+    "row": 5
+  },
+  {
+    "id": 4,
+    "quality": "Pluralidade",
+    "perception": "Percepção de senso de pertencimento",
+    "question": "A interface e a linguagem utilizada fazem diferentes usuários se sentirem respeitados e incluídos?",
+    "example": "Um aplicativo utiliza mensagens como “Você faz parte da nossa comunidade” e apresenta diferentes tipos de usuários nas imagens e exemplos.",
+    "row": 6
+  },
+  {
+    "id": 5,
+    "quality": "Participação",
+    "perception": "Percepção de habilidades digitais",
+    "question": "A interface permite que pessoas com diferentes níveis de experiência com tecnologia realizem suas tarefas?",
+    "example": "Um aplicativo apresenta etapas numeradas e indicações claras para concluir uma solicitação. Uma pessoa pouco acostumada com tecnologia consegue encontrar o botão de pagamento sem dificuldade.",
+    "row": 8
+  },
+  {
+    "id": 6,
+    "quality": "Participação",
+    "perception": "Percepção de conhecimentos técnicos",
+    "question": "A interface pode ser utilizada sem exigir conhecimentos técnicos avançados?",
+    "example": "Um sistema possui uma configuração simples para iniciantes, mas também permite configurações avançadas para especialistas.",
+    "row": 9
+  },
+  {
+    "id": 7,
+    "quality": "Participação",
+    "perception": "Percepção de contextualização",
+    "question": "A interface fornece explicações suficientes para que novos usuários compreendam como utilizá-la?",
+    "example": "Na primeira utilização, uma plataforma explica como criar uma tarefa e acompanhar seu andamento. Ao entrar em uma tela de configuração, aparecem explicações sobre o que cada opção significa.",
+    "row": 10
+  },
+  {
+    "id": 8,
+    "quality": "Participação",
+    "perception": "Percepção de desenvolvimento de liderança",
+    "question": "A interface oferece recursos que apoiam o usuário na organização, coordenação ou orientação de atividades colaborativas, quando isso faz parte de seu propósito?",
+    "example": "Uma ferramenta de projetos permite atribuir tarefas, definir responsáveis, estabelecer prazos e acompanhar o andamento. Uma plataforma oferece tutoriais sobre gestão de equipes, comunicação e delegação de tarefas.",
+    "row": 11
+  },
+  {
+    "id": 9,
+    "quality": "Participação",
+    "perception": "Percepção de gestão de tarefas sociais complexas",
+    "question": "A interface oferece recursos que facilitam a comunicação e a colaboração entre usuários com diferentes estilos de interação, quando essa interação faz parte de seu propósito de uso?",
+    "example": "Uma ferramenta de grupo permite discutir assuntos por mensagens em tempo real ou por comentários respondidos posteriormente. Um sistema permite que uma pessoa mais tímida contribua por texto, sem exigir que todos participem de reuniões ou chamadas. Uma plataforma oferece dicas ou treinamentos de comunicação, negociação e trabalho em equipe.",
+    "row": 12
+  },
+  {
+    "id": 10,
+    "quality": "Ativismo",
+    "perception": "Percepção de habilidades digitais",
+    "question": "A interface oferece orientações ou recursos de apoio para que usuários com pouca experiência digital consigam realizar suas tarefas?",
+    "example": "Um formulário explica como preencher cada campo e indica como corrigir informações inválidas. Um site oferece tutorial passo a passo, dicas ao passar o mouse e ajuda para quem tem dificuldade de usar a plataforma.",
+    "row": 14
+  },
+  {
+    "id": 11,
+    "quality": "Ativismo",
+    "perception": "Percepção de auto-confiança",
+    "question": "A interface apresenta feedbacks que ajudam o usuário a perceber seu progresso durante a utilização da plataforma e/ou realização de uma tarefa?",
+    "example": "Uma plataforma de estudos mostra que o estudante concluiu 6 de 8 etapas de um módulo.",
+    "row": 15
+  },
+  {
+    "id": 12,
+    "quality": "Ativismo",
+    "perception": "Percepção de auto-eficácia",
+    "question": "A interface facilita que o usuário se sinta capaz de realizar as tarefas propostas?",
+    "example": "Um editor de apresentações oferece modelos e orientações para ajudar iniciantes a criar sua primeira apresentação.",
+    "row": 16
+  },
+  {
+    "id": 13,
+    "quality": "Ativismo",
+    "perception": "Percepção de auto-eficácia",
+    "question": "A interface oferece recursos que ajudam o usuário a lidar com tarefas complexas e mensagens de erro sem se sentir incapaz de concluí-las?",
+    "example": "Ao ocorrer um erro no envio de um documento, o sistema explica o motivo e orienta como corrigir o arquivo e tentar novamente.",
+    "row": 17
+  },
+  {
+    "id": 14,
+    "quality": "Ativismo",
+    "perception": "Percepção de autolimitações",
+    "question": "A interface apresenta mensagens ou barreiras que podem fazer o usuário acreditar que não é capaz de realizar determinada tarefa?",
+    "example": "Após um erro, o sistema exibe “Você não sabe preencher este formulário”, em vez de explicar como corrigir o problema.",
+    "row": 18
+  },
+  {
+    "id": 15,
+    "quality": "Ecologia",
+    "perception": "Percepção de viés de gênero",
+    "question": "A interface ou a linguagem utilizada associa determinadas capacidades ou comportamentos a um gênero específico?",
+    "example": "Um aplicativo recomenda carreiras técnicas aos homens e profissões de cuidado às mulheres, sem considerar seus interesses individuais.",
+    "row": 20
+  },
+  {
+    "id": 16,
+    "quality": "Ecologia",
+    "perception": "Percepção de viés \"prove-it-again\"",
+    "question": "A interface exige que determinados usuários comprovem repetidamente sua capacidade ou legitimidade para realizar uma tarefa?",
+    "example": "Em um ambiente colaborativo, as contribuições de uma pessoa precisam ser aprovadas repetidamente, enquanto as de outras são aceitas automaticamente, sem justificativa aparente.",
+    "row": 21
+  },
+  {
+    "id": 17,
+    "quality": "Ecologia",
+    "perception": "Percepção de viés inconsciente",
+    "question": "A interface presume o que o usuário pensa ou sente ou quais são suas preferências, sem lhe perguntar?",
+    "example": "Após uma compra, o sistema presume que o cliente está satisfeito e solicita uma avaliação positiva, sem oferecer alternativas de resposta adequadas. Após uma compra, o site diz “Sabemos que você está muito feliz com sua compra”, sem perguntar.",
+    "row": 22
+  },
+  {
+    "id": 18,
+    "quality": "Corporificação",
+    "perception": "Percepção de expressão de etnia",
+    "question": "A interface oferece formas de representar ou expressar diferentes características étnicas, quando isso faz parte de suas funcionalidades?",
+    "example": "Um jogo permite personalizar o tom de pele, o cabelo e outras características físicas do avatar.",
+    "row": 24
+  },
+  {
+    "id": 19,
+    "quality": "Corporificação",
+    "perception": "Percepção de expressão de extraversão",
+    "question": "A interface permite que o usuário escolha como deseja interagir ou se expressar?",
+    "example": "Uma comunidade virtual permite participar por mensagens escritas, sem exigir a publicação de vídeos com a própria imagem.",
+    "row": 25
+  },
+  {
+    "id": 20,
+    "quality": "Corporificação",
+    "perception": "Percepção de expressão de gênero",
+    "question": "A interface permite que o usuário represente ou expresse sua identidade de gênero, quando isso é pertinente ao seu propósito?",
+    "example": "Uma plataforma permite informar os pronomes que o usuário deseja exibir no perfil, sem obrigar todos a fornecer essa informação. Uma rede social permite escolher foto, descrição, interesses e outras informações do perfil.",
+    "row": 26
+  },
+  {
+    "id": 21,
+    "quality": "Corporificação",
+    "perception": "Percepção de suporte a problemas de saúde",
+    "question": "A interface oferece recursos que facilitam seu uso por pessoas com limitações temporárias ou permanentes de saúde?",
+    "example": "Um aplicativo permite aumentar a fonte, ajustar o contraste e navegar por teclado, além de oferecer compatibilidade com tecnologias assistivas.",
+    "row": 27
+  },
+  {
+    "id": 22,
+    "quality": "Corporificação",
+    "perception": "Percepção de expressão de honestidade",
+    "question": "A interface encoraja que usuários apresentem diferentes perspectivas, quando a participação ou contribuição de usuários faz parte de seu propósito de uso?",
+    "example": "Em um fórum educacional, estudantes podem apresentar respostas divergentes e explicar seus raciocínios sem serem desqualificados por discordar da maioria. Existe um botão “Enviar feedback” para que usuários apresentem opiniões ou problemas diferentes dos previstos pela plataforma.",
+    "row": 28
+  },
+  {
+    "id": 23,
+    "quality": "Corporificação",
+    "perception": "Percepção de exaustão mental",
+    "question": "A interface apresenta características que podem causar cansaço mental ou dificultar a concentração?",
+    "example": "Durante uma leitura, o aplicativo exibe notificações constantes, animações e janelas promocionais que interrompem a atividade.",
+    "row": 29
+  },
+  {
+    "id": 24,
+    "quality": "Corporificação",
+    "perception": "Percepção de senso de identidade",
+    "question": "A interface oferece recursos para que o usuário personalize sua representação ou expresse aspectos de sua identidade?",
+    "example": "Uma plataforma permite personalizar a imagem do perfil, a descrição pessoal e outras informações de apresentação.",
+    "row": 30
+  },
+  {
+    "id": 25,
+    "quality": "Corporificação",
+    "perception": "Percepção de valores éticos",
+    "question": "A interface e linguagem utilizada parecem impor os valores da plataforma ao usuário?",
+    "example": "Uma plataforma de discussão desqualifica automaticamente opiniões divergentes, mesmo quando são respeitosas e pertinentes ao debate.",
+    "row": 31
+  },
+  {
+    "id": 26,
+    "quality": "Autorrevelação",
+    "perception": "Percepção de propósito de uso",
+    "question": "A interface permite que o usuário escolha como utilizá-la de acordo com seus objetivos e necessidades?",
+    "example": "Uma plataforma de estudos permite escolher entre assistir a uma aula, ler o material ou realizar exercícios, conforme a necessidade do estudante.",
+    "row": 33
+  }
+]

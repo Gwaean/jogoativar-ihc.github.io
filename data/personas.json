@@ -1,0 +1,52 @@
+[
+  {
+    "code": "P01",
+    "name": "Alex",
+    "age": 16,
+    "title": "Criar uma conta",
+    "context": "Alex vai usar uma plataforma de atividades da escola pela primeira vez.",
+    "goal": "Criar uma conta para participar das atividades.",
+    "need": "Alex prefere não informar seu gênero no cadastro e quer decidir quais informações pessoais compartilhar.",
+    "scene": 2
+  },
+  {
+    "code": "P02",
+    "name": "Joana",
+    "age": 23,
+    "title": "Organizar o grupo",
+    "context": "Joana estuda na faculdade e trabalha à tarde. Com três colegas, prepara uma apresentação para a feira de ciências.",
+    "goal": "Combinar quem fará cada tarefa e acompanhar o que falta antes da apresentação.",
+    "need": "O grupo tem horários diferentes. A divisão de tarefas precisa ficar disponível para todas as pessoas.",
+    "scene": 7
+  },
+  {
+    "code": "P03",
+    "name": "Ravi",
+    "age": 38,
+    "title": "Entregar o trabalho",
+    "context": "Ravi retomou os estudos na educação de jovens e adultos. Ao enviar um trabalho pela plataforma da escola, recebeu uma mensagem de falha.",
+    "goal": "Entender o que aconteceu e concluir a entrega.",
+    "need": "Ravi usa aplicativos no trabalho, mas esta plataforma é nova para ele. Ainda não conhece os formatos de arquivo aceitos.",
+    "scene": 12
+  },
+  {
+    "code": "P04",
+    "name": "Marina",
+    "age": 52,
+    "title": "Explorar carreiras",
+    "context": "Marina trabalha no comércio e pensa em mudar de profissão. Gosta de montar circuitos e participa de ações de cuidado na comunidade.",
+    "goal": "Explorar formações e carreiras ligadas aos seus interesses.",
+    "need": "Marina quer comparar caminhos técnicos e de cuidado antes de escolher uma nova formação.",
+    "scene": 14
+  },
+  {
+    "code": "P05",
+    "name": "Caio",
+    "age": 68,
+    "title": "Escolher como estudar",
+    "context": "Caio faz cursos on-line por interesse pessoal. Já assistiu à aula e tem quinze minutos para revisar antes de sair.",
+    "goal": "Consultar uma parte do conteúdo e praticar com exercícios.",
+    "need": "Caio costuma estudar pelo celular. Hoje prefere ler e praticar; em outra situação, pode escolher um vídeo.",
+    "scene": 25
+  }
+]
